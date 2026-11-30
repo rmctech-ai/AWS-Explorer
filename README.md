@@ -10,6 +10,32 @@ An interactive, step-by-step course on **serving files from AWS like a Cloud Eng
 
 ---
 
+## 📘 HOW IT WORKS
+
+**Where it fits:** Cloud Engineer lane, step 7 of the [post-CCP study roadmap](https://rmctech-ai.github.io/roadmap.html).
+
+| | |
+|---|---|
+| **The lab** | Two modes. **S3** evaluates a bucket config with IAM-style logic, Block Public Access, presigned URLs, CORS, lifecycle and replication. **CloudFront** replays requests through a CDN: behaviors, cache keys, TTLs, invalidations, OAC, signed URLs, geo restriction, WAF. |
+| **What you type** | A JSON config for the bucket or distribution, plus the requests to test. |
+| **Course tip** | Watch the cache HIT/MISS column in CloudFront mode; most interview questions live there. |
+| **Then do it for real** | Host your portfolio on S3 + CloudFront with OAC (a few cents a month). |
+
+Everything runs in your browser. Nothing touches a real AWS account, so break things freely.
+
+**The study loop (60–90 min per lesson)**
+
+1. Read the overview and the "why" (5 min). Say where you'd use it at work.
+2. Walk the 5 steps with the **Diagram** tab open (20 min). Write down each Memory Hook.
+3. Retype the commands or code in the lab. Don't copy-paste (15 min).
+4. Take the quiz (5 min). Reread the step behind every wrong answer.
+5. Do the ⚑ challenge **without the hint** (15–30 min). Hint only after 15 minutes stuck.
+6. Log it (5 min): one line in your learning log with what you built and what surprised you.
+
+Progress and XP live in this browser's local storage, so study on one browser profile. Sunday: reread the Cheat Sheet and redo one old challenge with no hints.
+
+---
+
 ## ▶ Run it
 
 No build step. Plain HTML/CSS/JS.
